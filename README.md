@@ -24,3 +24,6 @@ Static website built from the Opuntia Global profile text with grammar cleaned f
 
 ## WhatsApp number
 Main WhatsApp CTA uses: +263 715 379 413
+
+
+Owner requested update: project amounts removed, Muchekayaora Clinic removed, and Sacred Heart of Jesus Secondary School removed from the projects section.
